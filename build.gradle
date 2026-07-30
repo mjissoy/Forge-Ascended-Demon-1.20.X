@@ -104,6 +104,8 @@ repositories {
         name "KosmX's maven"
         url 'https://maven.kosmx.dev/'
     }
+
+    maven { url 'https://jitpack.io' }
 }
 
 dependencies {
@@ -122,6 +124,9 @@ dependencies {
     implementation fg.deobf("dev.kosmx.player-anim:player-animation-lib-forge:${project.player_anim}")
 
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+
+    implementation fg.deobf("com.github.mjissoy:DescendedCore:${descended_core_version}")
+
 
 }
 
